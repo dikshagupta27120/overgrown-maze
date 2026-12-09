@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Algorithms | THE OVERGROWN MAZE</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div id="app">
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">
+            <span>✿</span> OVERGROWN MAZE
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html#home">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#explore">Explore Mazes</a>
+            <a href="index.html#playground">Play Arena</a>
+            <a href="index.html#how-to-play">How to Play</a>
+            <a href="algorithms.html" style="color: var(--gold);">Algorithms</a>
+            <a href="index.html#leaderboard">Leaderboard</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <a href="index.html#playground" class="play-btn" style="padding: 9px 17px; min-width: auto;">✦ Back to Maze</a>
+        </div>
+    </header>
+
+    <!-- ALGORITHMS EXPLANATION SECTION -->
+    <section class="algorithms-section" id="algorithms">
+        <div class="section-heading">
+            <span>✧ BEHIND THE PATHFINDING ✧</span>
+            <h2>Search Algorithms Explained</h2>
+            <div class="gold-line"></div>
+            <p>How different graph traversal strategies explore the overgrown garden.</p>
+        </div>
+
+        <div class="algo-cards">
+            <!-- BFS CARD -->
+            <div class="algo-card">
+                <span class="algo-badge">DATA STRUCTURE: QUEUE (FIFO)</span>
+                <h3>Breadth-First Search (BFS)</h3>
+                <p>
+                    Explores the maze level by level, checking all nearest neighboring cells before moving further outward.
+                </p>
+                <ul>
+                    <li><strong>Shortest Path:</strong> Typically finds the shortest route in an unweighted maze where all moves have equal cost.</li>
+                    <li><strong>Exploration:</strong> Wide, layer-by-layer wave expansion.</li>
+                    <li><strong>Time Complexity:</strong> O(V + E)</li>
+                </ul>
+            </div>
+
+            <!-- DFS CARD -->
+            <div class="algo-card">
+                <span class="algo-badge">DATA STRUCTURE: STACK (LIFO)</span>
+                <h3>Depth-First Search (DFS)</h3>
+                <p>
+                    Plunges as deep as possible along a single corridor until hitting a dead end, then backtracks to try another branch.
+                </p>
+                <ul>
+                    <li><strong>Shortest Path:</strong> Does not ensure the shortest route; finds any valid path quickly in open spaces.</li>
+                    <li><strong>Exploration:</strong> Deep corridor traversal with backtracking.</li>
+                    <li><strong>Time Complexity:</strong> O(V + E)</li>
+                </ul>
+            </div>
+
+            <!-- A* CARD -->
+            <div class="algo-card">
+                <span class="algo-badge">DATA STRUCTURE: PRIORITY QUEUE</span>
+                <h3>A* Search Algorithm</h3>
+                <p>
+                    Uses a heuristic function f(n) = g(n) + h(n) to estimate distance to the goal and prioritize promising paths.
+                </p>
+                <ul>
+                    <li><strong>Shortest Path:</strong> Finds the optimal shortest path while visiting significantly fewer cells than BFS.</li>
+                    <li><strong>Heuristic:</strong> Manhattan Distance |x1 - x2| + |y1 - y2|.</li>
+                    <li><strong>Time Complexity:</strong> O(E log V)</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- COMPARISON TABLE -->
+        <div class="leaderboard-box" style="margin-top: 45px;">
+            <table class="leaderboard-table">
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>BFS</th>
+                        <th>DFS</th>
+                        <th>A* Search</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Core Data Structure</strong></td>
+                        <td>Queue (FIFO)</td>
+                        <td>Stack / Recursion</td>
+                        <td>Priority Queue (Min-Heap)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Search Strategy</strong></td>
+                        <td>Level-by-level</td>
+                        <td>Deep exploration & backtracking</td>
+                        <td>Cost + Heuristic guided</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Shortest Route</strong></td>
+                        <td>Yes (equal move cost)</td>
+                        <td>Not assured</td>
+                        <td>Yes (admissible heuristic)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Cells Visited</strong></td>
+                        <td>High (explores all directions)</td>
+                        <td>Moderate (depends on branch luck)</td>
+                        <td>Lowest (targets the End cell)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div style="text-align: center; margin-top: 45px;">
+            <a href="index.html#playground" class="play-btn">✦ TRY ALGORITHMS IN PLAY ARENA</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <h2>THE OVERGROWN MAZE</h2>
+        <p>A GARDEN OF TWISTING PATHS</p>
+        <div class="footer-line"></div>
+        <span>✿ Every path holds a secret. ✿</span>
+        <p class="copyright">© 2026 The Overgrown Maze. All rights reserved.</p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
