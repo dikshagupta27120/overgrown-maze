@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE OVERGROWN MAZE | A Garden of Twisting Paths</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div id="app">
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">
+            <span>✿</span> OVERGROWN MAZE
+        </div>
+
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#explore">Explore Mazes</a>
+            <a href="#playground">Play Arena</a>
+            <a href="#how-to-play">How to Play</a>
+            <a href="algorithms.html">Algorithms</a>
+            <a href="#leaderboard">Leaderboard</a>
+        </nav>
+
+        <div class="nav-buttons" id="auth-buttons">
+            <button type="button" class="login-btn" onclick="openAuthModal('login')">Login</button>
+            <button type="button" class="signup-btn" onclick="openAuthModal('signup')">Sign Up</button>
+        </div>
+    </header>
+
+    <!-- HERO / LANDING PAGE -->
+    <main class="hero" id="home">
+        <div class="hero-content">
+            <span class="welcome-text">
+                ✧ WELCOME TO THE ENCHANTED GARDEN ✧
+            </span>
+
+            <h1>
+                THE OVERGROWN
+                <span>MAZE</span>
+            </h1>
+
+            <p class="hero-subtitle">
+                A GARDEN OF TWISTING PATHS
+            </p>
+
+            <div class="gold-line"></div>
+
+            <p class="hero-description">
+                Every path holds a secret.
+                Every turn tells a story.
+                <br>
+                Dare to discover what lies beyond the garden?
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#playground" class="play-btn">
+                    ✦ PLAY NOW
+                </a>
+                <a href="#explore" class="explore-btn">
+                    EXPLORE THE GARDEN
+                </a>
+            </div>
+
+            <div class="hero-footer">
+                ✿ FOLLOW THE PATH · DISCOVER THE MAGIC ✿
+            </div>
+        </div>
+    </main>
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section" id="about">
+        <div class="section-heading">
+            <span>✧ THE STORY BEGINS ✧</span>
+            <h2>Beyond The Garden Gates</h2>
+            <div class="gold-line"></div>
+        </div>
+
+        <div class="about-content">
+            <div class="about-text">
+                <h3>A World Full of Mysteries</h3>
+                <p>
+                    Hidden beneath ancient trees lies an
+                    enchanted garden filled with mysterious
+                    pathways, forgotten chambers and secrets
+                    waiting to be discovered.
+                </p>
+                <p>
+                    Every maze is a new adventure.
+                    Choose your path, explore the unknown
+                    and find your way through the garden.
+                </p>
+                <a href="#explore" class="play-btn">
+                    DISCOVER THE MAZES
+                </a>
+            </div>
+
+            <div class="about-decoration">
+                <span class="forest-icon">🌿</span>
+                <h3>FIND YOUR PATH</h3>
+                <p>Every turn holds a secret.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPLORE MAZES SECTION -->
+    <section class="explore-section" id="explore">
+        <div class="section-heading">
+            <span>✧ CHOOSE YOUR ADVENTURE ✧</span>
+            <h2>Explore The Mazes</h2>
+            <div class="gold-line"></div>
+            <p>
+                Five shaped gardens.
+                Five unique adventures.
+                One unforgettable journey.
+            </p>
+        </div>
+
+        <div class="maze-cards">
+            <!-- PATTERN 1 -->
+            <div class="maze-card">
+                <div class="maze-preview original"><span>🌿</span></div>
+                <h3>The Original Garden</h3>
+                <p>The classic enchanted maze from Garden Gate (🌿) to Secret Pavilion (🏡).</p>
+                <span class="difficulty">CLASSIC</span>
+                <button class="select-pattern" data-pattern="original">Select Pattern</button>
+            </div>
+
+            <!-- PATTERN 2 -->
+            <div class="maze-card">
+                <div class="maze-preview twisted"><span>🦋</span></div>
+                <h3>The Butterfly Meadow</h3>
+                <p>A butterfly-shaped labyrinth guiding the Butterfly (🦋) to the Blossom (🌸).</p>
+                <span class="difficulty">ADVENTURE</span>
+                <button class="select-pattern" data-pattern="twisted">Select Pattern</button>
+            </div>
+
+            <!-- PATTERN 3 -->
+            <div class="maze-card">
+                <div class="maze-preview chambers"><span>🌱</span></div>
+                <h3>The Enchanted Leaf</h3>
+                <p>A leaf-shaped garden trail flowing from the Stem (🌱) to the Dewdrop (💧).</p>
+                <span class="difficulty">MYSTERY</span>
+                <button class="select-pattern" data-pattern="chambers">Select Pattern</button>
+            </div>
+
+            <!-- PATTERN 4 -->
+            <div class="maze-card">
+                <div class="maze-preview crystal"><span>💎</span></div>
+                <h3>The Crystal Passage</h3>
+                <p>A diamond-cut crystal maze connecting Crystal Core (💎) to Starlight (✨).</p>
+                <span class="difficulty">EXPLORATION</span>
+                <button class="select-pattern" data-pattern="crystal">Select Pattern</button>
+            </div>
+
+            <!-- PATTERN 5 -->
+            <div class="maze-card">
+                <div class="maze-preview kingdom"><span>👑</span></div>
+                <h3>The Forgotten Kingdom</h3>
+                <p>A royal crest labyrinth leading the Royal Key (🗝️) to the Ancient Crown (👑).</p>
+                <span class="difficulty">LEGENDARY</span>
+                <button class="select-pattern" data-pattern="kingdom">Select Pattern</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAZE PLAYGROUND SECTION (JAVA BACKEND VISUALIZER) -->
+    <section class="playground-section" id="playground">
+        <div class="section-heading">
+            <span>✧ INTERACTIVE PATHFINDER ✧</span>
+            <h2 id="active-theme-title">The Original Garden</h2>
+            <div class="gold-line"></div>
+            <p>Generate a shaped maze, customize Start & End markers, and solve via our Java Backend (BFS, DFS, or A*).</p>
+        </div>
+
+        <div class="visualizer-container">
+            <!-- DYNAMIC THEME LEGEND -->
+            <div id="pattern-legend" class="pattern-legend"></div>
+
+            <!-- MAZE GRID -->
+            <div id="maze-grid" class="maze-grid theme-original"></div>
+
+            <!-- CONTROLS BAR -->
+            <div class="controls-panel">
+                <div class="control-group">
+                    <label for="rows-input">Rows:</label>
+                    <input type="number" id="rows-input" value="17" min="9" max="35" step="2">
+                </div>
+
+                <div class="control-group">
+                    <label for="cols-input">Columns:</label>
+                    <input type="number" id="cols-input" value="17" min="9" max="35" step="2">
+                </div>
+
+                <div class="control-group">
+                    <label for="difficulty-select">Difficulty:</label>
+                    <select id="difficulty-select">
+                        <option value="EASY">EASY</option>
+                        <option value="MEDIUM" selected>MEDIUM</option>
+                        <option value="HARD">HARD</option>
+                    </select>
+                </div>
+
+                <div class="control-group">
+                    <label for="algo-select">Algorithm:</label>
+                    <select id="algo-select">
+                        <option value="BFS">BFS (Shortest Path)</option>
+                        <option value="DFS">DFS (Backtracking)</option>
+                        <option value="ASTAR">A* (Heuristic)</option>
+                    </select>
+                </div>
+
+                <div class="action-buttons">
+                    <button type="button" id="btn-generate" class="ctrl-btn primary">Generate Maze</button>
+                    <button type="button" id="btn-set-start" class="ctrl-btn">Move Start</button>
+                    <button type="button" id="btn-set-end" class="ctrl-btn">Move End</button>
+                    <button type="button" id="btn-run" class="ctrl-btn gold">Run Search</button>
+                    <button type="button" id="btn-clear" class="ctrl-btn">Clear Path</button>
+                </div>
+            </div>
+
+            <!-- LIVE METRICS STATUS BAR -->
+            <div class="status-bar" id="status-bar">
+                Ready to explore! Click "Generate Maze" or "Run Search".
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW TO PLAY SECTION -->
+    <section class="howto-section" id="how-to-play">
+        <div class="section-heading">
+            <span>✧ GARDEN EXPLORER GUIDE ✧</span>
+            <h2>How To Play</h2>
+            <div class="gold-line"></div>
+        </div>
+
+        <div class="steps-grid">
+            <div class="step-card">
+                <span class="step-num">01</span>
+                <h3>Choose Pattern & Size</h3>
+                <p>Select any of the 5 shaped garden themes and set odd Rows & Columns (9 to 35) along with Difficulty.</p>
+            </div>
+            <div class="step-card">
+                <span class="step-num">02</span>
+                <h3>Mark Start & End</h3>
+                <p>Each pattern places custom Start & End icons automatically, or you can move them onto any open path cell.</p>
+            </div>
+            <div class="step-card">
+                <span class="step-num">03</span>
+                <h3>Select Algorithm</h3>
+                <p>Pick <strong>BFS</strong> (Queue - shortest path), <strong>DFS</strong> (Stack - deep exploration), or <strong>A*</strong> (Heuristic search).</p>
+            </div>
+            <div class="step-card">
+                <span class="step-num">04</span>
+                <h3>Run & Compare</h3>
+                <p>Click <strong>Run Search</strong> to solve via the Java Backend and record your efficiency on the Leaderboard.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- LEADERBOARD SECTION -->
+    <section class="leaderboard-section" id="leaderboard">
+        <div class="section-heading">
+            <span>✧ HALL OF EXPLORERS ✧</span>
+            <h2>Garden Leaderboard</h2>
+            <div class="gold-line"></div>
+            <p>Top pathfinding runs synced with the Java backend.</p>
+        </div>
+
+        <div class="leaderboard-box">
+            <table class="leaderboard-table">
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Explorer</th>
+                        <th>Garden Theme</th>
+                        <th>Algorithm</th>
+                        <th>Visited Cells</th>
+                        <th>Path Length</th>
+                    </tr>
+                </thead>
+                <tbody id="leaderboard-body">
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <h2>THE OVERGROWN MAZE</h2>
+        <p>A GARDEN OF TWISTING PATHS</p>
+        <div class="footer-line"></div>
+        <span>✿ Every path holds a secret. ✿</span>
+        <p class="copyright">© 2026 The Overgrown Maze. All rights reserved.</p>
+    </footer>
+
+</div>
+
+<!-- LOGIN / SIGNUP MODAL -->
+<div id="auth-modal" class="modal-overlay hidden">
+    <div class="modal-card">
+        <button type="button" class="close-modal" onclick="closeAuthModal()">✕</button>
+        <span class="welcome-text">✧ EXPLORER PORTAL ✧</span>
+        <h2 id="modal-title">Welcome Back</h2>
+        <div class="gold-line"></div>
+        <form id="auth-form">
+            <input type="text" id="auth-username" placeholder="Explorer Name" required>
+            <input type="password" id="auth-password" placeholder="Secret Passcode" required>
+            <button type="submit" class="play-btn" style="width: 100%; margin-top: 10px;" id="auth-submit-btn">Login</button>
+        </form>
+        <p class="modal-switch" id="modal-switch-text"></p>
+    </div>
+</div>
+
+<script src="js/patterns.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
